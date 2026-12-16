@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": "skills",
+      "include_only": [
+        "01-product-decoder",
+        "02-flow-script-studio"
+      ]
+    }
+  ]
+}

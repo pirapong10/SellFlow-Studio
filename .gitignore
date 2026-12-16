@@ -1,0 +1,10 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# SellFlow temporary QA draft files
+outputs/.draft*.md
+
+# OS metadata
+.DS_Store
+Thumbs.db
